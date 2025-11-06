@@ -1,0 +1,7 @@
+{
+  "name": "Méditohana",
+  "description": "Plateforme nationale de gestion unifiée des dossiers médicaux à Madagascar. This app helps patients find nearby medical centers using their location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
